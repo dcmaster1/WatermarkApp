@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light -->
+    <color name="c_bg">#F6F1EC</color>
+    <color name="c_surface">#FBF7F3</color>
+    <color name="c_outline">#E4D9D2</color>
+    <!-- Botón principal (grafito) -->
+    <color name="c_primary">#3F3E3D</color>
+    <color name="c_primary_text">#000000</color>
+
+    <!-- Botón secundario (rosa polvo) -->
+    <color name="c_secondary">#E9CFC8</color>
+    <color name="c_secondary_text">#2C2B2A</color>
+
+    <!-- Botón terciario (arena) -->
+    <color name="c_tertiary">#C7A98E</color>
+    <color name="c_tertiary_text">#2C2B2A</color>
+
+    <!-- Texto principal (NO negro puro) -->
+    <color name="c_text">#E4D9D2</color>
+
+    <!-- Texto secundario -->
+    <color name="c_muted">#7A726E</color>
+
+
+</resources>

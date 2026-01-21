@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.WatermarkApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/c_primary</item>
+        <item name="colorPrimaryVariant">@color/c_primary</item>
+        <item name="colorSecondary">@color/c_tertiary</item>
+        <item name="android:textColorPrimary">@color/c_text</item>
+        <item name="android:textColorSecondary">@color/c_muted</item>
+
+        <item name="android:colorBackground">@color/c_bg</item>
+        <item name="colorSurface">@color/c_surface</item>
+    </style>
+
+
+
+</resources>

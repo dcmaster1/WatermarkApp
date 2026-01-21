@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="c_bg">#121212</color>
+    <color name="c_surface">#E4D9D2</color>
+    <color name="c_outline">#E4D9D2</color>
+
+    <!-- Texto principal en oscuro (NO blanco puro) -->
+    <color name="c_text">#000000</color>
+
+    <!-- Texto secundario -->
+    <color name="c_muted">#F2ECE7</color>
+
+
+    <color name="c_primary">#E4D9D2</color>
+    <color name="c_primary_text">#E4D9D2</color>
+
+    <color name="c_secondary">#3A2F2B</color>
+    <color name="c_secondary_text">#F1F1F1</color>
+
+    <color name="c_tertiary">#C7A98E</color>
+    <color name="c_tertiary_text">#1A1817</color>
+
+</resources>
